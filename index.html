@@ -1,0 +1,43 @@
+<html lang="en">
+    <!-- Lukas's Meme Generator -->
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Lukas's Meme Generator</title>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+
+    <body>
+        <div id="area1">
+            <div id="areaOneBackgroundOne" class="background-image-1"></div>
+            <div id="areaOneBackgroundTwo" class="background-image-2"></div>
+        </div>
+
+        <div id="area2" class="form-container">
+
+            <form id="meme-form" class="form-group">
+                <label for="top-text" class="form-label">Text for the Top:</label>
+                <input type="text" name="top-text" id="top-text" class="form-input" placeholder="Enter Text">
+                <label for="bottom-text" class="form-label">Text for the Bottom:</label>
+                <input type="text" name="bottom-text" id="bottom-text" class="form-input" placeholder="Enter Text">
+                <label for="img-url" class="form-label">Image for Background:</label>
+                <input type="url" name="img-url" id="img-url" class="form-input"
+                    placeholder="ex. https://www.example.com/pic.jpg">
+                <button id="generate-meme-btn" type="button" class="form-button"
+                    onclick="handleSubmit(event)">GENERATE!</button>
+            </form>
+        </div>
+
+        <div id="area3">
+
+            <div id="display-memes-box" class="box-container">
+                <!-- this is where the memes will go -->
+            </div>
+
+        </div>
+
+        <script src="app.js"></script>
+    </body>
+
+</html>
