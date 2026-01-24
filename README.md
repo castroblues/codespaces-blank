@@ -83,7 +83,7 @@ Let’s make the world a little funnier, one pixel at a time. 👾🚀
 
 ---
 
-**[Start Meme-ing Now!](https://github.com/castroblues/lukas-meme-generator)**
+**[Start Meme-ing Now!](https://castroblues.github.io/lukas-meme-generator)**
 
 ---
 
