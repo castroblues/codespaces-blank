@@ -2,7 +2,7 @@
 
 Welcome to **Lukas's Meme Generator**—the not-so-average meme creator, coded with a dash of love, laughter, and family inspiration. With a sleek welcome visual and a super simple form, you can bring any picture to meme life in seconds!
 
-![Welcome Visual Screenshot or GIF here]
+![Welcome Visual Screenshot](https://github.com/castroblues/lukas-meme-generator/blob/main/meme-generator-in-action.png)
 
 ---
 
